@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "repo": "xiguajuncc/hikrobot-camera-assets",
+  "builtAt": "2026-12-22T15:06:44+08:00",
+  "modelEncoding": "lossless-gzip-9",
+  "modelDecoder": "DecompressionStream('gzip')",
+  "stats": {
+    "totalCameras": 640,
+    "availableModels": 611,
+    "missingModels": 29,
+    "missingImages": 7,
+    "uniqueModels": 46,
+    "uniqueImages": 191,
+    "rawModelTotalBytes": 268187632,
+    "allModelsSha256Verified": true
+  },
+  "paths": {
+    "cameraCatalog": "data/camera_catalog.min.json",
+    "threeBundle": "vendor/three_bundle.js",
+    "threeLicense": "vendor/LICENSE",
+    "thumbDir": "img/thumb",
+    "fullDir": "img/full",
+    "modelsDir": "models"
+  },
+  "assets": {
+    "cameraCatalog": {
+      "bytes": 245064,
+      "sha256": "c9570a90ba20afd3"
+    },
+    "threeBundle": {
+      "bytes": 888587,
+      "sha256": "3fdd4a21dbaa51c4"
+    },
+    "threeLicense": {
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5"
+    },
+    "thumbs": {
+      "count": 191,
+      "bytes": 1577344
+    },
+    "fullImages": {
+      "count": 191,
+      "bytes": 1993048
+    },
+    "models": {
+      "count": 46,
+      "encoding": "gzip",
+      "bytes": 90925770,
+      "rawBytes": 268187632,
+      "ratioPct": 33.9
+    }
+  },
+  "totalBytes": 95630894
+}
